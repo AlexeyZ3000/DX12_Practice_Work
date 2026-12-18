@@ -147,7 +147,7 @@ void Renderer::render() {
 	};
 	cmdList_->ClearRenderTargetView(rtvHandle, clearColor, 0, nullptr);
 
-	D3D12_VIEWPORT viewport{};
+	D3D12_VIEWPORT viewport{}; // перевод координат шейдера в пиксели окна
 	viewport.TopLeftX = 0.0f;
 	viewport.TopLeftY = 0.0f;
 	viewport.Width = static_cast<float>(size_.first);
@@ -156,7 +156,7 @@ void Renderer::render() {
 	viewport.MaxDepth = 1.0f;
 	cmdList_->RSSetViewports(1, &viewport);
 
-	D3D12_RECT scissor{};
+	D3D12_RECT scissor{}; 
 	scissor.left = 0;
 	scissor.top = 0;
 	scissor.right = static_cast<LONG>(size_.first);

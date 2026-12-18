@@ -1,5 +1,6 @@
 #pragma once
 
+#include "InputDevice.hpp"
 #include "window.hpp"
 #include "renderer.hpp"
 
@@ -14,6 +15,7 @@ public:
 	int run(HINSTANCE instance);
 
 private:
+	InputDevice input_;
 	Window window_;
 	Renderer renderer_;
 };

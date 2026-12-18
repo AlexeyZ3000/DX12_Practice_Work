@@ -22,7 +22,7 @@ public:
 		}
 	}
 	ConstantBuffer(const ConstantBuffer&) = delete;
-	operator=(const ConstantBuffer&) = delete;
+	ConstantBuffer& operator=(const ConstantBuffer&) = delete;
 
 	void init(ID3D12Device* device) {
 		constexpr UINT64 alignedSize = (sizeof(T) + 255ull) & ~255ull;

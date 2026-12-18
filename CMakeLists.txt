@@ -13,6 +13,8 @@ add_executable(
     	src/triangle_pass.hpp
     	src/triangle_pass.cpp
         src/constant_buffer.hpp
+	src/InputDevice.hpp
+	src/InputDevice.cpp
 )
 
 target_compile_features(my_engine PRIVATE cxx_std_20)
