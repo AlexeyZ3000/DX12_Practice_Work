@@ -1,0 +1,30 @@
+# Сборка и IDE
+build/
+out/
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+CMakeUserPresets.json
+
+# Бинарники и отладочные символы
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.dll
+
+# Скомпилированные шейдеры
+*.cso
+*.dxil
+
+# Дампы GPU-профайлеров (RenderDoc, PIX)
+*.rdc
+*.wpix
+
+# Кэш пакетных менеджеров
+packages/
+vcpkg_installed/
